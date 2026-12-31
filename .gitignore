@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.csv
+*.db
+*.joblib
+*.log
+*.geojson
+metrics.json
+reports/
+raw/
